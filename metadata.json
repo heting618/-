@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Celestial Christmas Particles",
+  "description": "A cinematic 3D experience featuring a morphing particle system that transitions from a spiral Christmas tree to romantic messages, rendered with React Three Fiber and post-processing bloom.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
